@@ -1,0 +1,230 @@
+
+/* =========================================
+   LUXURY INDUSTRIAL
+   GLOBAL VISUAL SYSTEM
+   ========================================= */
+
+/* GLOBAL COLOR AND SURFACE DETAILS */
+
+body {
+  background: var(--color-ivory);
+
+  background-image:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(183,124,80,.045),
+      transparent 32%
+    ),
+    radial-gradient(
+      ellipse at 100% 90%,
+      rgba(49,81,90,.035),
+      transparent 35%
+    );
+
+  color: var(--color-graphite);
+}
+
+/* BUTTON SYSTEM */
+
+.button {
+  min-height: 49px;
+  border-radius: 12px;
+  font-weight: 650;
+  letter-spacing: -.15px;
+
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition),
+    background var(--transition),
+    border-color var(--transition);
+}
+
+.button-primary {
+  color: white;
+
+  background: var(--gradient-navy);
+
+  box-shadow:
+    0 7px 19px rgba(20,40,50,.14);
+}
+
+.button-primary:hover {
+  background:
+    linear-gradient(120deg, #203b46, #31515a);
+
+  box-shadow:
+    0 12px 26px rgba(20,40,50,.21);
+}
+
+.button-copper {
+  color: white;
+  background: var(--gradient-copper);
+
+  box-shadow: var(--shadow-copper);
+}
+
+.button-copper:hover {
+  box-shadow:
+    0 14px 30px rgba(183,124,80,.31);
+}
+
+.button-outline {
+  color: var(--color-navy);
+
+  background:
+    linear-gradient(135deg, rgba(255,255,255,.85), rgba(242,240,233,.7));
+
+  border: 1px solid rgba(32,59,70,.18);
+  border-radius: 12px;
+}
+
+.button-outline:hover {
+  background: white;
+  border-color: rgba(183,124,80,.52);
+}
+
+/* SECTION HEADINGS */
+
+.section-heading h2 {
+  font-weight: 850;
+  letter-spacing: -.8px;
+}
+
+.section-heading p {
+  color: #788184;
+  line-height: 2.3;
+}
+
+.section-eyebrow {
+  color: var(--color-copper-dark);
+  font-weight: 850;
+  letter-spacing: 1.5px;
+}
+
+/* COMMON CARDS */
+
+.product-card,
+.industry-card,
+.article-preview,
+.principle-card,
+.service-card,
+.industry-full-card,
+.project-card,
+.knowledge-card {
+  border-radius: 23px;
+  border: 1px solid rgba(32,59,70,.085);
+
+  box-shadow: var(--shadow-soft);
+
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition),
+    border-color var(--transition);
+}
+
+/* HOVER */
+
+.product-card:hover,
+.industry-card:hover,
+.article-preview:hover,
+.principle-card:hover,
+.service-card:hover,
+.industry-full-card:hover,
+.project-card:hover,
+.knowledge-card:hover {
+  border-color: rgba(183,124,80,.36);
+  box-shadow: var(--shadow-hover);
+}
+
+/* IMAGE CORNERS */
+
+.product-card__image,
+.industry-full-card__image,
+.project-card__image,
+.knowledge-card__image,
+.article-preview__image {
+  overflow: hidden;
+}
+
+.product-card__image img,
+.industry-full-card__image img,
+.project-card__image img,
+.knowledge-card__image img,
+.article-preview__image img {
+  transition: transform var(--transition-slow);
+}
+
+.product-card:hover .product-card__image img,
+.industry-full-card:hover .industry-full-card__image img,
+.project-card:hover .project-card__image img,
+.knowledge-card:hover .knowledge-card__image img,
+.article-preview:hover .article-preview__image img {
+  transform: scale(1.055);
+}
+
+/* FORMS */
+
+.inquiry-form,
+.contact-form-panel {
+  border-radius: 23px;
+  border: 1px solid rgba(32,59,70,.09);
+
+  box-shadow: var(--shadow-card);
+}
+
+.inquiry-form input,
+.inquiry-form select,
+.inquiry-form textarea,
+.catalog-search,
+.knowledge-search {
+  border-radius: 12px;
+}
+
+/* PAGE CONTAINERS */
+
+.catalog-empty,
+.not-found-inline {
+  border-radius: 24px;
+}
+
+/* FOOTER DETAILS */
+
+.site-footer {
+  background:
+    radial-gradient(
+      ellipse at 10% 0%,
+      rgba(183,124,80,.13),
+      transparent 38%
+    ),
+    linear-gradient(
+      125deg,
+      #101f28,
+      #142832 55%,
+      #243f49
+    );
+}
+
+/* ACCESSIBILITY */
+
+:where(
+  a,
+  button,
+  input,
+  select,
+  textarea
+):focus-visible {
+  outline: 3px solid rgba(183,124,80,.42);
+  outline-offset: 3px;
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}

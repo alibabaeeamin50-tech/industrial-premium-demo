@@ -1,0 +1,82 @@
+
+:root {
+  /* BRAND COLORS */
+
+  --color-navy: #142832;
+  --color-navy-soft: #203b46;
+  --color-navy-light: #31515a;
+
+  --color-graphite: #242c30;
+  --color-graphite-light: #3d494d;
+
+  --color-copper: #b77c50;
+  --color-copper-light: #d19a6d;
+  --color-copper-dark: #895a39;
+
+  --color-champagne: #e0b58c;
+  --color-steel: #84999a;
+
+  --color-ivory: #f3f1eb;
+  --color-ivory-dark: #e9e7df;
+  --color-white: #ffffff;
+
+  --color-muted: #858e90;
+  --color-border: #e1dfd7;
+  --color-success: #43856d;
+
+  /* TYPOGRAPHY */
+
+  --font-main: "Vazirmatn Variable", sans-serif;
+
+  /* LAYOUT */
+
+  --container-width: 1200px;
+
+  /* RADIUS SYSTEM */
+
+  --radius-xs: 7px;
+  --radius-sm: 11px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-2xl: 34px;
+
+  /* GRADIENT SYSTEM */
+
+  --gradient-navy:
+    linear-gradient(135deg, #142832 0%, #203b46 52%, #31515a 100%);
+
+  --gradient-copper:
+    linear-gradient(120deg, #956039 0%, #b77c50 48%, #d19a6d 100%);
+
+  --gradient-ivory:
+    linear-gradient(135deg, #ffffff 0%, #f7f5ef 55%, #edf0eb 100%);
+
+  --gradient-steel:
+    linear-gradient(145deg, #f5f6f3 0%, #e8eeeb 55%, #dce5e2 100%);
+
+  --gradient-warm:
+    linear-gradient(135deg, #faf5ef 0%, #f0e5d8 55%, #e7e8df 100%);
+
+  /* SHADOW SYSTEM */
+
+  --shadow-soft:
+    0 8px 24px rgba(20, 40, 50, 0.055);
+
+  --shadow-card:
+    0 15px 38px rgba(20, 40, 50, 0.085);
+
+  --shadow-hover:
+    0 24px 55px rgba(20, 40, 50, 0.14);
+
+  --shadow-copper:
+    0 10px 26px rgba(183, 124, 80, 0.22);
+
+  /* TRANSITIONS */
+
+  --transition:
+    260ms cubic-bezier(.2, .7, .2, 1);
+
+  --transition-slow:
+    550ms cubic-bezier(.2, .7, .2, 1);
+}

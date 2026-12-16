@@ -1,0 +1,156 @@
+
+.page-hero {
+  position: relative;
+  overflow: hidden;
+
+  padding-block: 92px 100px;
+
+  color: white;
+  background: var(--color-navy);
+}
+
+.page-hero::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      120deg,
+      transparent 40%,
+      rgba(185, 120, 69, 0.13)
+    ),
+    repeating-linear-gradient(
+      135deg,
+      transparent 0,
+      transparent 49px,
+      rgba(255, 255, 255, 0.035) 50px,
+      transparent 51px
+    );
+}
+
+.page-hero::after {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  top: -320px;
+  left: -100px;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 45px rgba(255, 255, 255, 0.025),
+    0 0 0 90px rgba(255, 255, 255, 0.018);
+}
+
+.page-hero__inner {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.page-hero__breadcrumb {
+  margin-bottom: 28px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: rgba(255, 255, 255, 0.53);
+  font-size: 11px;
+}
+
+.page-hero__breadcrumb a:hover {
+  color: var(--color-copper-light);
+}
+
+.page-hero .section-eyebrow {
+  color: var(--color-copper-light);
+}
+
+.page-hero h1 {
+  max-width: 760px;
+  margin: 10px 0 15px;
+
+  color: white;
+
+  font-size: clamp(31px, 4vw, 53px);
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.page-hero p {
+  max-width: 670px;
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.64);
+  font-size: 14px;
+  line-height: 2.2;
+}
+
+.page-hero__mark {
+  min-width: 190px;
+
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+
+  opacity: 0.64;
+}
+
+.page-hero__mark-inner {
+  width: 145px;
+  height: 145px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  outline: 1px solid rgba(255, 255, 255, 0.16);
+  outline-offset: 7px;
+
+  transform: rotate(45deg);
+}
+
+.page-hero__mark-inner span {
+  color: var(--color-copper-light);
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: bold;
+
+  transform: rotate(-45deg);
+}
+
+.page-hero__mark small {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 8px;
+  letter-spacing: 2px;
+  direction: ltr;
+}
+
+@media (max-width: 700px) {
+  .page-hero {
+    padding-block: 60px 65px;
+  }
+
+  .page-hero__mark {
+    display: none;
+  }
+
+  .page-hero__breadcrumb {
+    margin-bottom: 20px;
+  }
+}

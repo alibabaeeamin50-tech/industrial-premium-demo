@@ -1,0 +1,346 @@
+
+/* =========================================
+   PRODUCT CATALOG
+   LUXURY REFINEMENT
+   ========================================= */
+
+.catalog-section,
+.product-detail-section {
+  position: relative;
+
+  background:
+    radial-gradient(
+      ellipse at 90% 0%,
+      rgba(183,124,80,.075),
+      transparent 33%
+    ),
+    linear-gradient(
+      140deg,
+      #ffffff,
+      #f7f6f0 58%,
+      #ebefeb
+    );
+}
+
+/* TOOLBAR */
+
+.catalog-toolbar {
+  padding-bottom: 26px;
+  border-bottom-color: rgba(32,59,70,.12);
+}
+
+.catalog-toolbar__title > span {
+  width: 51px;
+  height: 51px;
+
+  background: var(--gradient-copper);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow-copper);
+}
+
+.catalog-toolbar__title strong {
+  font-weight: 800;
+}
+
+.catalog-search {
+  min-height: 52px;
+
+  background: linear-gradient(135deg, #fff, #f2f1eb);
+
+  border: 1px solid rgba(32,59,70,.12);
+  border-radius: 14px;
+
+  box-shadow: 0 6px 19px rgba(20,40,50,.045);
+}
+
+.catalog-search:focus-within {
+  background: #fff;
+  border-color: var(--color-copper);
+
+  box-shadow:
+    0 0 0 4px rgba(183,124,80,.10),
+    0 8px 22px rgba(20,40,50,.07);
+}
+
+/* CATEGORY FILTERS */
+
+.catalog-categories {
+  gap: 10px;
+}
+
+.catalog-category {
+  min-height: 42px;
+
+  background: linear-gradient(145deg, #fff, #f3f2ed);
+
+  border: 1px solid rgba(32,59,70,.11);
+  border-radius: 999px;
+
+  transition:
+    transform var(--transition),
+    color var(--transition),
+    background var(--transition),
+    box-shadow var(--transition);
+}
+
+.catalog-category:hover {
+  transform: translateY(-2px);
+
+  color: var(--color-copper-dark);
+
+  background:
+    linear-gradient(130deg, #fff, #f6eadd);
+
+  border-color: rgba(183,124,80,.4);
+}
+
+.catalog-category.active {
+  color: white;
+
+  background:
+    linear-gradient(125deg, #142832, #24434d 65%, #36555b);
+
+  border-color: transparent;
+
+  box-shadow: 0 7px 19px rgba(20,40,50,.17);
+}
+
+/* EMPTY STATE */
+
+.catalog-empty {
+  border: 1px solid rgba(32,59,70,.09);
+  border-radius: 25px;
+
+  background:
+    radial-gradient(
+      circle at 50% 5%,
+      rgba(183,124,80,.12),
+      transparent 50%
+    ),
+    linear-gradient(145deg, #fff, #f5f3ed 67%, #eaf0eb);
+
+  box-shadow: var(--shadow-soft);
+}
+
+/* PRODUCT DETAILS */
+
+.product-detail-grid {
+  gap: clamp(35px, 5vw, 65px);
+}
+
+.product-detail-image {
+  border-radius: 27px;
+
+  border: 1px solid rgba(183,124,80,.25);
+
+  box-shadow:
+    0 20px 50px rgba(20,40,50,.14),
+    0 5px 15px rgba(20,40,50,.045);
+}
+
+.product-detail-image img {
+  transition: transform var(--transition-slow);
+}
+
+.product-detail-image:hover img {
+  transform: scale(1.045);
+}
+
+.product-detail-image__label {
+  border: 1px solid rgba(255,255,255,.19);
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      120deg,
+      rgba(20,40,50,.95),
+      rgba(49,81,90,.89)
+    );
+
+  backdrop-filter: blur(14px);
+}
+
+.product-detail-content h2 {
+  font-weight: 850;
+}
+
+.product-detail-actions .button {
+  min-height: 49px;
+  border-radius: 12px;
+}
+
+/* DETAIL PANELS */
+
+.product-detail-columns {
+  gap: 20px;
+}
+
+.detail-panel {
+  padding: 28px;
+
+  background:
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(183,124,80,.075),
+      transparent 45%
+    ),
+    linear-gradient(
+      145deg,
+      #ffffff,
+      #f7f6f0 63%,
+      #eaf0ec
+    );
+
+  border: 1px solid rgba(32,59,70,.10);
+  border-radius: 22px;
+
+  box-shadow: 0 8px 25px rgba(20,40,50,.055);
+
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition),
+    border-color var(--transition);
+}
+
+.detail-panel:hover {
+  transform: translateY(-4px);
+
+  border-color: rgba(183,124,80,.34);
+
+  box-shadow:
+    0 17px 35px rgba(20,40,50,.09);
+}
+
+.detail-panel__heading {
+  border-bottom-color: rgba(32,59,70,.11);
+}
+
+.detail-panel__heading svg {
+  padding: 8px;
+
+  width: 37px;
+  height: 37px;
+
+  background: linear-gradient(140deg, #f7eadd, #ebd5c0);
+
+  border-radius: 12px;
+}
+
+.detail-panel__heading h3 {
+  font-weight: 800;
+}
+
+/* SPECIFICATIONS */
+
+.specification-list > div {
+  min-height: 48px;
+  border-bottom-color: rgba(32,59,70,.08);
+}
+
+.specification-list strong {
+  font-weight: 750;
+}
+
+/* FEATURE CHECKS */
+
+.detail-feature-list > div {
+  padding: 5px 0;
+}
+
+.detail-feature-list svg {
+  box-sizing: content-box;
+
+  padding: 5px;
+
+  background: linear-gradient(140deg, #f6e9dc, #e9d5bf);
+
+  border-radius: 8px;
+}
+
+/* APPLICATION TAGS */
+
+.application-tags span {
+  padding: 9px 16px;
+
+  background:
+    linear-gradient(140deg, #fff, #f0eee7);
+
+  border: 1px solid rgba(32,59,70,.11);
+  border-radius: 999px;
+
+  transition:
+    background var(--transition),
+    transform var(--transition),
+    border-color var(--transition);
+}
+
+.application-tags span:hover {
+  transform: translateY(-2px);
+
+  background: linear-gradient(135deg, #fff, #f5e8db);
+
+  border-color: rgba(183,124,80,.4);
+}
+
+/* TECHNICAL NOTE */
+
+.product-detail-note {
+  background:
+    radial-gradient(
+      ellipse at 0% 50%,
+      rgba(183,124,80,.10),
+      transparent 55%
+    ),
+    linear-gradient(125deg, #f9f2e9, #f1e9df 55%, #eaede6);
+
+  border: 1px solid rgba(183,124,80,.16);
+  border-right: 4px solid var(--color-copper);
+
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(20,40,50,.035);
+}
+
+.product-detail-note strong {
+  font-weight: 800;
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 750px) {
+  .product-detail-image {
+    border-radius: 22px;
+  }
+
+  .detail-panel {
+    border-radius: 19px;
+  }
+}
+
+@media (max-width: 520px) {
+  .catalog-toolbar__title > span {
+    border-radius: 14px;
+  }
+
+  .catalog-category {
+    border-radius: 999px;
+  }
+
+  .product-detail-image {
+    border-radius: 19px;
+  }
+
+  .product-detail-columns {
+    gap: 14px;
+  }
+
+  .detail-panel {
+    padding: 21px;
+  }
+
+  .product-detail-note {
+    padding: 19px;
+  }
+}
